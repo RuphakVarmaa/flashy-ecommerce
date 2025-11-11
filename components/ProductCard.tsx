@@ -26,9 +26,12 @@ export default function ProductCard({ product }: ProductCardProps) {
             src={product.image}
             alt={product.name}
             fill
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             className={`object-cover transition-transform duration-500 ${
               isHovered ? 'scale-110' : 'scale-100'
             }`}
+            loading="lazy"
+            quality={85}
           />
           <div className={`absolute inset-0 bg-black/0 transition-all duration-300 ${
             isHovered ? 'bg-black/10' : ''

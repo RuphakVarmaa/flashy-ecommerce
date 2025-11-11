@@ -38,7 +38,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
             <div className="text-2xl font-bold bg-gradient-to-r from-black to-gray-600 bg-clip-text text-transparent">
-              FLASHY
+              STYLE
             </div>
           </Link>
 
@@ -60,9 +60,9 @@ export default function Navbar() {
 
           {/* Right Icons */}
           <div className="flex items-center space-x-4">
-            <button className="p-2 hover:bg-gray-100 rounded-full transition-colors">
+            <Link href="/products" className="p-2 hover:bg-gray-100 rounded-full transition-colors">
               <Search className="w-5 h-5" />
-            </button>
+            </Link>
             <button className="p-2 hover:bg-gray-100 rounded-full transition-colors">
               <Heart className="w-5 h-5" />
             </button>

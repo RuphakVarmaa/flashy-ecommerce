@@ -4,12 +4,13 @@ import './globals.css'
 import Navbar from '@/components/Navbar'
 import CartProvider from '@/components/CartProvider'
 import SessionProvider from '@/components/SessionProvider'
+import { Toaster } from 'react-hot-toast'
 
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Flashy Ecommerce - Modern Fashion Store',
-  description: 'Discover the latest trends in fashion',
+  title: 'Modern Ecommerce - Fashion & Lifestyle Store',
+  description: 'Discover the latest trends in fashion and lifestyle products',
 }
 
 export default function RootLayout({
@@ -24,6 +25,7 @@ export default function RootLayout({
           <CartProvider>
             <Navbar />
             {children}
+            <Toaster position="top-right" />
           </CartProvider>
         </SessionProvider>
       </body>
